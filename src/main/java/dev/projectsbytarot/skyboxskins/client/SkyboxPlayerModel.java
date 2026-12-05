@@ -34,7 +34,8 @@ public class SkyboxPlayerModel extends ModelPlayer {
         }
 
         float partialTicks = ageInTicks - player.ticksExisted;
-        SkyboxShader.RenderState shaderState = SkyboxShader.begin(partialTicks, player.getName());
+        SkyboxShader.RenderState shaderState = SkyboxShader.begin(
+                partialTicks, player.getName(), player.hurtTime > 0);
         if (shaderState == null) {
             super.render(entity, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch, scale);
             return;

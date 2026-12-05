@@ -5,6 +5,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.entity.Entity;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.client.renderer.GlStateManager;
+import net.minecraft.client.renderer.OpenGlHelper;
 import org.lwjgl.BufferUtils;
 import org.lwjgl.opengl.ARBFragmentShader;
 import org.lwjgl.opengl.ARBShaderObjects;
@@ -25,6 +26,7 @@ import java.nio.FloatBuffer;
 public final class SkyboxShader {
     private static int programId;
     private static boolean initialized;
+    private static final FloatBuffer DAMAGE_TINT_BUFFER = BufferUtils.createFloatBuffer(4);
 
     private SkyboxShader() {
     }
@@ -80,7 +82,7 @@ public final class SkyboxShader {
         return true;
     }
 
-    public static RenderState begin(float partialTicks, String playerName) {
+    public static RenderState begin(float partialTicks, String playerName, boolean applyDamageTint) {
         if (!initialize()) {
             return null;
         }
@@ -96,6 +98,19 @@ public final class SkyboxShader {
         int previousTexture0 = getTextureBinding(GL13.GL_TEXTURE0);
         int previousTexture1 = getTextureBinding(GL13.GL_TEXTURE1);
         int previousTexture2 = getTextureBinding(GL13.GL_TEXTURE2);
+        float tintRed = 1.0F;
+        float tintGreen = 1.0F;
+        float tintBlue = 1.0F;
+        float tintAlpha = 0.0F;
+        if (applyDamageTint) {
+            GlStateManager.setActiveTexture(OpenGlHelper.lightmapTexUnit);
+            DAMAGE_TINT_BUFFER.clear();
+            GL11.glGetTexEnv(GL11.GL_TEXTURE_ENV, GL11.GL_TEXTURE_ENV_COLOR, DAMAGE_TINT_BUFFER);
+            tintRed = DAMAGE_TINT_BUFFER.get(0);
+            tintGreen = DAMAGE_TINT_BUFFER.get(1);
+            tintBlue = DAMAGE_TINT_BUFFER.get(2);
+            tintAlpha = DAMAGE_TINT_BUFFER.get(3);
+        }
 
         GlStateManager.setActiveTexture(GL13.GL_TEXTURE0);
         ResourceLocation maskLocation = SkyboxTextures.getMaskLocation();
@@ -111,6 +126,7 @@ public final class SkyboxShader {
         setUniformInt("skinTex", 0);
         setUniformInt("maskTex", 1);
         setUniformInt("skyboxTex", 2);
+        setUniformVec4("damageTint", tintRed, tintGreen, tintBlue, tintAlpha);
         setUniformMatrix("viewRotationInverse", getInverseCameraRotation(viewEntity, partialTicks));
 
         return new RenderState(previousProgram, previousActiveTexture, previousTexture0, previousTexture1,
@@ -121,6 +137,13 @@ public final class SkyboxShader {
         int location = ARBShaderObjects.glGetUniformLocationARB(programId, name);
         if (location >= 0) {
             ARBShaderObjects.glUniform1iARB(location, value);
+        }
+    }
+
+    private static void setUniformVec4(String name, float x, float y, float z, float w) {
+        int location = ARBShaderObjects.glGetUniformLocationARB(programId, name);
+        if (location >= 0) {
+            ARBShaderObjects.glUniform4fARB(location, x, y, z, w);
         }
     }
 

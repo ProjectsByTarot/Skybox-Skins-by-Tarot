@@ -34315,20 +34315,21 @@ Rename method net/minecraft/entity/Entity/isInvisible ()Z[929,940]::isInvisible-
 Rename method net/minecraft/command/ICommandSender/getName ()Ljava/lang/String;[1071,1078]::getName->func_70005_c_
 Rename method net/minecraft/client/model/ModelBase/render (Lnet/minecraft/entity/Entity;FFFFFF)V[1109,1115]::render->func_78088_a
 Rename field net/minecraft/entity/Entity/ticksExisted[1281,1293]::ticksExisted->field_70173_aa
-[method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/begin, (FLjava/lang/String;)Ldev/projectsbytarot/skyboxskins/client/SkyboxShader$RenderState;]
-Rename method net/minecraft/command/ICommandSender/getName ()Ljava/lang/String;[1384,1391]::getName->func_70005_c_
-Rename method net/minecraft/client/model/ModelBase/render (Lnet/minecraft/entity/Entity;FFFFFF)V[1455,1461]::render->func_78088_a
-Rename class net/minecraft/client/model/ModelRenderer[1586,1599]::ModelRenderer->ModelRenderer
-Rename field net/minecraft/client/model/ModelBiped/bipedHeadwear[1633,1646]::bipedHeadwear->field_178720_f
-Rename field net/minecraft/client/model/ModelPlayer/bipedBodyWear[1665,1678]::bipedBodyWear->field_178730_v
-Rename field net/minecraft/client/model/ModelPlayer/bipedLeftArmwear[1697,1713]::bipedLeftArmwear->field_178734_a
-Rename field net/minecraft/client/model/ModelPlayer/bipedRightArmwear[1729,1746]::bipedRightArmwear->field_178732_b
-Rename field net/minecraft/client/model/ModelPlayer/bipedLeftLegwear[1761,1777]::bipedLeftLegwear->field_178733_c
-Rename field net/minecraft/client/model/ModelPlayer/bipedRightLegwear[1793,1810]::bipedRightLegwear->field_178731_d
-Rename field net/minecraft/client/model/ModelRenderer/showModel[1978,1987]::showModel->field_78806_j
-Rename field net/minecraft/client/model/ModelRenderer/showModel[2019,2028]::showModel->field_78806_j
-Rename method net/minecraft/client/model/ModelBase/render (Lnet/minecraft/entity/Entity;FFFFFF)V[2085,2091]::render->func_78088_a
-Rename field net/minecraft/client/model/ModelRenderer/showModel[2285,2294]::showModel->field_78806_j
+[method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/begin, (FLjava/lang/String;Z)Ldev/projectsbytarot/skyboxskins/client/SkyboxShader$RenderState;]
+Rename method net/minecraft/command/ICommandSender/getName ()Ljava/lang/String;[1401,1408]::getName->func_70005_c_
+Rename field net/minecraft/entity/EntityLivingBase/hurtTime[1425,1433]::hurtTime->field_70737_aN
+Rename method net/minecraft/client/model/ModelBase/render (Lnet/minecraft/entity/Entity;FFFFFF)V[1499,1505]::render->func_78088_a
+Rename class net/minecraft/client/model/ModelRenderer[1630,1643]::ModelRenderer->ModelRenderer
+Rename field net/minecraft/client/model/ModelBiped/bipedHeadwear[1677,1690]::bipedHeadwear->field_178720_f
+Rename field net/minecraft/client/model/ModelPlayer/bipedBodyWear[1709,1722]::bipedBodyWear->field_178730_v
+Rename field net/minecraft/client/model/ModelPlayer/bipedLeftArmwear[1741,1757]::bipedLeftArmwear->field_178734_a
+Rename field net/minecraft/client/model/ModelPlayer/bipedRightArmwear[1773,1790]::bipedRightArmwear->field_178732_b
+Rename field net/minecraft/client/model/ModelPlayer/bipedLeftLegwear[1805,1821]::bipedLeftLegwear->field_178733_c
+Rename field net/minecraft/client/model/ModelPlayer/bipedRightLegwear[1837,1854]::bipedRightLegwear->field_178731_d
+Rename field net/minecraft/client/model/ModelRenderer/showModel[2022,2031]::showModel->field_78806_j
+Rename field net/minecraft/client/model/ModelRenderer/showModel[2063,2072]::showModel->field_78806_j
+Rename method net/minecraft/client/model/ModelBase/render (Lnet/minecraft/entity/Entity;FFFFFF)V[2129,2135]::render->func_78088_a
+Rename field net/minecraft/client/model/ModelRenderer/showModel[2329,2338]::showModel->field_78806_j
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/RenderState/restore, ()V]
 Import: net.minecraft.client.entity.AbstractClientPlayer
 Import: net.minecraft.client.model.ModelPlayer
@@ -34339,6 +34340,7 @@ End  Processing: dev\projectsbytarot\skyboxskins\client\SkyboxPlayerModel.java
 
 Start Processing: dev\projectsbytarot\skyboxskins\client\SkyboxShader.java
 Warning: dev\projectsbytarot\skyboxskins\client\SkyboxShader.java has CRLF line endings; consider switching to LF
+[method, org/lwjgl/BufferUtils/createFloatBuffer, (I)Ljava/nio/FloatBuffer;]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/SkyboxShader, ()V]
 FOUND CONSTR method dev/projectsbytarot/skyboxskins/client/SkyboxShader/SkyboxShader ()V dev/projectsbytarot/skyboxskins/client/SkyboxShader
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/initialize, ()Z]
@@ -34347,9 +34349,9 @@ FOUND CONSTR method dev/projectsbytarot/skyboxskins/client/SkyboxShader/SkyboxSh
 [method, org/lwjgl/opengl/GLContext/getCapabilities, ()Lorg/lwjgl/opengl/ContextCapabilities;]
 [method, org/apache/logging/log4j/Logger/error, (Ljava/lang/String;)V]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/compileShader, (Lnet/minecraft/util/ResourceLocation;I)I]
-Rename class net/minecraft/util/ResourceLocation[1500,1516]::ResourceLocation->ResourceLocation
+Rename class net/minecraft/util/ResourceLocation[1643,1659]::ResourceLocation->ResourceLocation
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/compileShader, (Lnet/minecraft/util/ResourceLocation;I)I]
-Rename class net/minecraft/util/ResourceLocation[1691,1707]::ResourceLocation->ResourceLocation
+Rename class net/minecraft/util/ResourceLocation[1834,1850]::ResourceLocation->ResourceLocation
 [method, org/lwjgl/opengl/ARBShaderObjects/glDeleteObjectARB, (I)V]
 [method, org/lwjgl/opengl/ARBShaderObjects/glDeleteObjectARB, (I)V]
 [method, org/lwjgl/opengl/ARBShaderObjects/glCreateProgramObjectARB, ()I]
@@ -34362,45 +34364,59 @@ Rename class net/minecraft/util/ResourceLocation[1691,1707]::ResourceLocation->R
 [method, org/apache/logging/log4j/Logger/error, (Ljava/lang/String;[Ljava/lang/Object;)V]
 [method, org/lwjgl/opengl/ARBShaderObjects/glGetInfoLogARB, (II)Ljava/lang/String;]
 [method, org/lwjgl/opengl/ARBShaderObjects/glDeleteObjectARB, (I)V]
-[method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/begin, (FLjava/lang/String;)Ldev/projectsbytarot/skyboxskins/client/SkyboxShader$RenderState;]
+[method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/begin, (FLjava/lang/String;Z)Ldev/projectsbytarot/skyboxskins/client/SkyboxShader$RenderState;]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/initialize, ()Z]
-Rename class net/minecraft/client/Minecraft[3131,3140]::Minecraft->Minecraft
-Rename class net/minecraft/client/Minecraft[3153,3162]::Minecraft->Minecraft
-Rename method net/minecraft/client/Minecraft/getMinecraft ()Lnet/minecraft/client/Minecraft;[3163,3175]::getMinecraft->func_71410_x
-Rename class net/minecraft/entity/Entity[3187,3193]::Entity->Entity
-Rename method net/minecraft/client/Minecraft/getRenderViewEntity ()Lnet/minecraft/entity/Entity;[3217,3236]::getRenderViewEntity->func_175606_aa
+Rename class net/minecraft/client/Minecraft[3299,3308]::Minecraft->Minecraft
+Rename class net/minecraft/client/Minecraft[3321,3330]::Minecraft->Minecraft
+Rename method net/minecraft/client/Minecraft/getMinecraft ()Lnet/minecraft/client/Minecraft;[3331,3343]::getMinecraft->func_71410_x
+Rename class net/minecraft/entity/Entity[3355,3361]::Entity->Entity
+Rename method net/minecraft/client/Minecraft/getRenderViewEntity ()Lnet/minecraft/entity/Entity;[3385,3404]::getRenderViewEntity->func_175606_aa
 [method, org/lwjgl/opengl/GL11/glGetInteger, (I)I]
 [method, org/lwjgl/opengl/GL11/glGetInteger, (I)I]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/getTextureBinding, (I)I]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/getTextureBinding, (I)I]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/getTextureBinding, (I)I]
-Rename class net/minecraft/client/renderer/GlStateManager[3671,3685]::GlStateManager->GlStateManager
-Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[3686,3702]::setActiveTexture->func_179138_g
-Rename class net/minecraft/util/ResourceLocation[3727,3743]::ResourceLocation->ResourceLocation
+Rename class net/minecraft/client/renderer/GlStateManager[3998,4012]::GlStateManager->GlStateManager
+Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[4013,4029]::setActiveTexture->func_179138_g
+Rename class net/minecraft/client/renderer/OpenGlHelper[4027,4039]::OpenGlHelper->OpenGlHelper
+Rename field net/minecraft/client/renderer/OpenGlHelper/lightmapTexUnit[4040,4055]::lightmapTexUnit->field_77476_b
+[method, java/nio/Buffer/clear, ()Ljava/nio/Buffer;]
+[method, org/lwjgl/opengl/GL11/glGetTexEnv, (IILjava/nio/FloatBuffer;)V]
+[method, java/nio/FloatBuffer/get, (I)F]
+[method, java/nio/FloatBuffer/get, (I)F]
+[method, java/nio/FloatBuffer/get, (I)F]
+[method, java/nio/FloatBuffer/get, (I)F]
+Rename class net/minecraft/client/renderer/GlStateManager[4414,4428]::GlStateManager->GlStateManager
+Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[4429,4445]::setActiveTexture->func_179138_g
+Rename class net/minecraft/util/ResourceLocation[4470,4486]::ResourceLocation->ResourceLocation
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxTextures/getMaskLocation, ()Lnet/minecraft/util/ResourceLocation;]
-Rename class net/minecraft/util/ResourceLocation[3801,3817]::ResourceLocation->ResourceLocation
+Rename class net/minecraft/util/ResourceLocation[4544,4560]::ResourceLocation->ResourceLocation
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxTextures/getSkyboxLocation, (Ljava/lang/String;)Lnet/minecraft/util/ResourceLocation;]
-Rename class net/minecraft/client/renderer/GlStateManager[3889,3903]::GlStateManager->GlStateManager
-Rename method net/minecraft/client/renderer/GlStateManager/bindTexture (I)V[3904,3915]::bindTexture->func_179144_i
-Rename class net/minecraft/client/renderer/GlStateManager[3945,3959]::GlStateManager->GlStateManager
-Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[3960,3976]::setActiveTexture->func_179138_g
-Rename method net/minecraft/client/Minecraft/getTextureManager ()Lnet/minecraft/client/renderer/texture/TextureManager;[4011,4028]::getTextureManager->func_110434_K
-Rename method net/minecraft/client/renderer/texture/TextureManager/bindTexture (Lnet/minecraft/util/ResourceLocation;)V[4027,4038]::bindTexture->func_110577_a
-Rename class net/minecraft/client/renderer/GlStateManager[4064,4078]::GlStateManager->GlStateManager
-Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[4079,4095]::setActiveTexture->func_179138_g
-Rename method net/minecraft/client/Minecraft/getTextureManager ()Lnet/minecraft/client/renderer/texture/TextureManager;[4130,4147]::getTextureManager->func_110434_K
-Rename method net/minecraft/client/renderer/texture/TextureManager/bindTexture (Lnet/minecraft/util/ResourceLocation;)V[4146,4157]::bindTexture->func_110577_a
-Rename class net/minecraft/client/renderer/GlStateManager[4185,4199]::GlStateManager->GlStateManager
-Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[4200,4216]::setActiveTexture->func_179138_g
+Rename class net/minecraft/client/renderer/GlStateManager[4632,4646]::GlStateManager->GlStateManager
+Rename method net/minecraft/client/renderer/GlStateManager/bindTexture (I)V[4647,4658]::bindTexture->func_179144_i
+Rename class net/minecraft/client/renderer/GlStateManager[4688,4702]::GlStateManager->GlStateManager
+Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[4703,4719]::setActiveTexture->func_179138_g
+Rename method net/minecraft/client/Minecraft/getTextureManager ()Lnet/minecraft/client/renderer/texture/TextureManager;[4754,4771]::getTextureManager->func_110434_K
+Rename method net/minecraft/client/renderer/texture/TextureManager/bindTexture (Lnet/minecraft/util/ResourceLocation;)V[4770,4781]::bindTexture->func_110577_a
+Rename class net/minecraft/client/renderer/GlStateManager[4807,4821]::GlStateManager->GlStateManager
+Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[4822,4838]::setActiveTexture->func_179138_g
+Rename method net/minecraft/client/Minecraft/getTextureManager ()Lnet/minecraft/client/renderer/texture/TextureManager;[4873,4890]::getTextureManager->func_110434_K
+Rename method net/minecraft/client/renderer/texture/TextureManager/bindTexture (Lnet/minecraft/util/ResourceLocation;)V[4889,4900]::bindTexture->func_110577_a
+Rename class net/minecraft/client/renderer/GlStateManager[4928,4942]::GlStateManager->GlStateManager
+Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[4943,4959]::setActiveTexture->func_179138_g
 [method, org/lwjgl/opengl/ARBShaderObjects/glUseProgramObjectARB, (I)V]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/setUniformInt, (Ljava/lang/String;I)V]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/setUniformInt, (Ljava/lang/String;I)V]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/setUniformInt, (Ljava/lang/String;I)V]
+[method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/setUniformVec4, (Ljava/lang/String;FFFF)V]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/setUniformMatrix, (Ljava/lang/String;Lorg/lwjgl/util/vector/Matrix4f;)V]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/getInverseCameraRotation, (Lnet/minecraft/entity/Entity;F)Lorg/lwjgl/util/vector/Matrix4f;]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/setUniformInt, (Ljava/lang/String;I)V]
 [method, org/lwjgl/opengl/ARBShaderObjects/glGetUniformLocationARB, (ILjava/lang/CharSequence;)I]
 [method, org/lwjgl/opengl/ARBShaderObjects/glUniform1iARB, (II)V]
+[method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/setUniformVec4, (Ljava/lang/String;FFFF)V]
+[method, org/lwjgl/opengl/ARBShaderObjects/glGetUniformLocationARB, (ILjava/lang/CharSequence;)I]
+[method, org/lwjgl/opengl/ARBShaderObjects/glUniform4fARB, (IFFFF)V]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/setUniformMatrix, (Ljava/lang/String;Lorg/lwjgl/util/vector/Matrix4f;)V]
 [method, org/lwjgl/opengl/ARBShaderObjects/glGetUniformLocationARB, (ILjava/lang/CharSequence;)I]
 [method, org/lwjgl/BufferUtils/createFloatBuffer, (I)Ljava/nio/FloatBuffer;]
@@ -34408,24 +34424,24 @@ Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V
 [method, java/nio/Buffer/flip, ()Ljava/nio/Buffer;]
 [method, org/lwjgl/opengl/ARBShaderObjects/glUniformMatrix4ARB, (IZLjava/nio/FloatBuffer;)V]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/getTextureBinding, (I)I]
-Rename class net/minecraft/client/renderer/GlStateManager[5388,5402]::GlStateManager->GlStateManager
-Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[5403,5419]::setActiveTexture->func_179138_g
+Rename class net/minecraft/client/renderer/GlStateManager[6495,6509]::GlStateManager->GlStateManager
+Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[6510,6526]::setActiveTexture->func_179138_g
 [method, org/lwjgl/opengl/GL11/glGetInteger, (I)I]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/getInverseCameraRotation, (Lnet/minecraft/entity/Entity;F)Lorg/lwjgl/util/vector/Matrix4f;]
-Rename class net/minecraft/entity/Entity[5553,5559]::Entity->Entity
-Rename field net/minecraft/entity/Entity/prevRotationYaw[5625,5640]::prevRotationYaw->field_70126_B
-Rename field net/minecraft/entity/Entity/rotationYaw[5669,5680]::rotationYaw->field_70177_z
-Rename field net/minecraft/entity/Entity/prevRotationYaw[5696,5711]::prevRotationYaw->field_70126_B
-Rename field net/minecraft/entity/Entity/prevRotationPitch[5760,5777]::prevRotationPitch->field_70127_C
-Rename field net/minecraft/entity/Entity/rotationPitch[5804,5817]::rotationPitch->field_70125_A
-Rename field net/minecraft/entity/Entity/prevRotationPitch[5831,5848]::prevRotationPitch->field_70127_C
+Rename class net/minecraft/entity/Entity[6660,6666]::Entity->Entity
+Rename field net/minecraft/entity/Entity/prevRotationYaw[6732,6747]::prevRotationYaw->field_70126_B
+Rename field net/minecraft/entity/Entity/rotationYaw[6776,6787]::rotationYaw->field_70177_z
+Rename field net/minecraft/entity/Entity/prevRotationYaw[6803,6818]::prevRotationYaw->field_70126_B
+Rename field net/minecraft/entity/Entity/prevRotationPitch[6867,6884]::prevRotationPitch->field_70127_C
+Rename field net/minecraft/entity/Entity/rotationPitch[6911,6924]::rotationPitch->field_70125_A
+Rename field net/minecraft/entity/Entity/prevRotationPitch[6938,6955]::prevRotationPitch->field_70127_C
 [method, org/lwjgl/util/vector/Matrix/setIdentity, ()Lorg/lwjgl/util/vector/Matrix;]
 [method, org/lwjgl/util/vector/Matrix4f/rotate, (FLorg/lwjgl/util/vector/Vector3f;Lorg/lwjgl/util/vector/Matrix4f;Lorg/lwjgl/util/vector/Matrix4f;)Lorg/lwjgl/util/vector/Matrix4f;]
 [method, java/lang/Math/toRadians, (D)D]
 [method, org/lwjgl/util/vector/Matrix4f/rotate, (FLorg/lwjgl/util/vector/Vector3f;Lorg/lwjgl/util/vector/Matrix4f;Lorg/lwjgl/util/vector/Matrix4f;)Lorg/lwjgl/util/vector/Matrix4f;]
 [method, java/lang/Math/toRadians, (D)D]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/compileShader, (Lnet/minecraft/util/ResourceLocation;I)I]
-Rename class net/minecraft/util/ResourceLocation[6313,6329]::ResourceLocation->ResourceLocation
+Rename class net/minecraft/util/ResourceLocation[7420,7436]::ResourceLocation->ResourceLocation
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/readShader, (Lnet/minecraft/util/ResourceLocation;)Ljava/lang/String;]
 [method, org/apache/logging/log4j/Logger/error, (Ljava/lang/String;[Ljava/lang/Object;)V]
 [method, org/lwjgl/opengl/ARBShaderObjects/glCreateShaderObjectARB, (I)I]
@@ -34436,12 +34452,12 @@ Rename class net/minecraft/util/ResourceLocation[6313,6329]::ResourceLocation->R
 [method, org/lwjgl/opengl/ARBShaderObjects/glGetInfoLogARB, (II)Ljava/lang/String;]
 [method, org/lwjgl/opengl/ARBShaderObjects/glDeleteObjectARB, (I)V]
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/readShader, (Lnet/minecraft/util/ResourceLocation;)Ljava/lang/String;]
-Rename class net/minecraft/util/ResourceLocation[7263,7279]::ResourceLocation->ResourceLocation
-Rename class net/minecraft/client/Minecraft[7339,7348]::Minecraft->Minecraft
-Rename method net/minecraft/client/Minecraft/getMinecraft ()Lnet/minecraft/client/Minecraft;[7349,7361]::getMinecraft->func_71410_x
-Rename method net/minecraft/client/Minecraft/getResourceManager ()Lnet/minecraft/client/resources/IResourceManager;[7364,7382]::getResourceManager->func_110442_L
-Rename method net/minecraft/client/resources/IResourceManager/getResource (Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/client/resources/IResource;[7380,7391]::getResource->func_110536_a
-Rename method net/minecraft/client/resources/IResource/getInputStream ()Ljava/io/InputStream;[7404,7418]::getInputStream->func_110527_b
+Rename class net/minecraft/util/ResourceLocation[8370,8386]::ResourceLocation->ResourceLocation
+Rename class net/minecraft/client/Minecraft[8446,8455]::Minecraft->Minecraft
+Rename method net/minecraft/client/Minecraft/getMinecraft ()Lnet/minecraft/client/Minecraft;[8456,8468]::getMinecraft->func_71410_x
+Rename method net/minecraft/client/Minecraft/getResourceManager ()Lnet/minecraft/client/resources/IResourceManager;[8471,8489]::getResourceManager->func_110442_L
+Rename method net/minecraft/client/resources/IResourceManager/getResource (Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/client/resources/IResource;[8487,8498]::getResource->func_110536_a
+Rename method net/minecraft/client/resources/IResource/getInputStream ()Ljava/io/InputStream;[8511,8525]::getInputStream->func_110527_b
 [method, java/io/BufferedReader/readLine, ()Ljava/lang/String;]
 [method, java/lang/AbstractStringBuilder/append, (Ljava/lang/String;)Ljava/lang/AbstractStringBuilder;]
 [method, java/lang/Appendable/append, (C)Ljava/lang/Appendable;]
@@ -34450,24 +34466,25 @@ Rename method net/minecraft/client/resources/IResource/getInputStream ()Ljava/io
 FOUND CONSTR method dev/projectsbytarot/skyboxskins/client/SkyboxShader/RenderState/RenderState (IIIII)V dev/projectsbytarot/skyboxskins/client/SkyboxShader/RenderState
 [method, dev/projectsbytarot/skyboxskins/client/SkyboxShader/RenderState/restore, ()V]
 [method, org/lwjgl/opengl/ARBShaderObjects/glUseProgramObjectARB, (I)V]
-Rename class net/minecraft/client/renderer/GlStateManager[8681,8695]::GlStateManager->GlStateManager
-Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[8696,8712]::setActiveTexture->func_179138_g
-Rename class net/minecraft/client/renderer/GlStateManager[8741,8755]::GlStateManager->GlStateManager
-Rename method net/minecraft/client/renderer/GlStateManager/bindTexture (I)V[8756,8767]::bindTexture->func_179144_i
-Rename class net/minecraft/client/renderer/GlStateManager[8801,8815]::GlStateManager->GlStateManager
-Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[8816,8832]::setActiveTexture->func_179138_g
-Rename class net/minecraft/client/renderer/GlStateManager[8861,8875]::GlStateManager->GlStateManager
-Rename method net/minecraft/client/renderer/GlStateManager/bindTexture (I)V[8876,8887]::bindTexture->func_179144_i
-Rename class net/minecraft/client/renderer/GlStateManager[8921,8935]::GlStateManager->GlStateManager
-Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[8936,8952]::setActiveTexture->func_179138_g
-Rename class net/minecraft/client/renderer/GlStateManager[8981,8995]::GlStateManager->GlStateManager
-Rename method net/minecraft/client/renderer/GlStateManager/bindTexture (I)V[8996,9007]::bindTexture->func_179144_i
-Rename class net/minecraft/client/renderer/GlStateManager[9041,9055]::GlStateManager->GlStateManager
-Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[9056,9072]::setActiveTexture->func_179138_g
+Rename class net/minecraft/client/renderer/GlStateManager[9788,9802]::GlStateManager->GlStateManager
+Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[9803,9819]::setActiveTexture->func_179138_g
+Rename class net/minecraft/client/renderer/GlStateManager[9848,9862]::GlStateManager->GlStateManager
+Rename method net/minecraft/client/renderer/GlStateManager/bindTexture (I)V[9863,9874]::bindTexture->func_179144_i
+Rename class net/minecraft/client/renderer/GlStateManager[9908,9922]::GlStateManager->GlStateManager
+Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[9923,9939]::setActiveTexture->func_179138_g
+Rename class net/minecraft/client/renderer/GlStateManager[9968,9982]::GlStateManager->GlStateManager
+Rename method net/minecraft/client/renderer/GlStateManager/bindTexture (I)V[9983,9994]::bindTexture->func_179144_i
+Rename class net/minecraft/client/renderer/GlStateManager[10028,10042]::GlStateManager->GlStateManager
+Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[10043,10059]::setActiveTexture->func_179138_g
+Rename class net/minecraft/client/renderer/GlStateManager[10088,10102]::GlStateManager->GlStateManager
+Rename method net/minecraft/client/renderer/GlStateManager/bindTexture (I)V[10103,10114]::bindTexture->func_179144_i
+Rename class net/minecraft/client/renderer/GlStateManager[10148,10162]::GlStateManager->GlStateManager
+Rename method net/minecraft/client/renderer/GlStateManager/setActiveTexture (I)V[10163,10179]::setActiveTexture->func_179138_g
 Import: net.minecraft.client.Minecraft
 Import: net.minecraft.entity.Entity
 Import: net.minecraft.util.ResourceLocation
 Import: net.minecraft.client.renderer.GlStateManager
+Import: net.minecraft.client.renderer.OpenGlHelper
 Adding 0 imports
 End  Processing: dev\projectsbytarot\skyboxskins\client\SkyboxShader.java
 
